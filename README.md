@@ -28,10 +28,7 @@
 
 在 [Releases](../../releases) 中同步提供两个正式签名安装包，使用同一正式签名与同步递增的 `versionCode`，支持直接覆盖升级：
 
-| 安装包 | 包名 | 适用场景 |
-| :--- | :--- | :--- |
-| **`LIQUIDCORE-4.6.18-b794.apk`** | `com.liyin.player` | 通用 Android 5.0–16 手机、平板与 Hi-Fi 随身播放器（DAP） |
-| **`LIQUIDCORE-4.6.18-b794-vivo-island.apk`** | `com.apple.android.music` | 专为 vivo / iQOO OriginOS 适配，支持系统原子岛实时胶囊显示 |
+
 
 - **多厂商动态岛 / 实况通知**：应用声明 `appCategory="audio"` 与 `CATEGORY_APP_MUSIC`，适配小米 HyperOS 超级岛、OPPO ColorOS 16（Android 16 Live Updates）以及 vivo/iQOO 原子岛；可在 **设置 → 播放与按键** 独立开关。
 
